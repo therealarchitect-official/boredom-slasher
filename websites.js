@@ -13,5 +13,6 @@ const websites = [
     { name: "Geogeussr", url: "https://www.geoguessr.com" },
     { name: "Wikitok", url: "https://www.wikitok.io" },
     { name: "🤣Funny Animals 2026🤣Funny Dogs video🐶 part-26-03", url: "https://odysee.com/%24/embed/%40FunnyChannel%3Ad2%2FFunny-052365%3Ae?r=9xATNFc2PNgcFZraUMYZEEK1XnfwGTcD" },
+    { name: "Internet Archive", url: "httpa://archive.org" },
     { name: "Bouncy Balls", url: "https://bouncyballs.org" }
 ];
