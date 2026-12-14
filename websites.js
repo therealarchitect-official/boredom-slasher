@@ -14,5 +14,11 @@ const websites = [
     { name: "Wikitok", url: "https://www.wikitok.io" },
     { name: "🤣Funny Animals 2026🤣Funny Dogs video🐶 part-26-03", url: "https://odysee.com/%24/embed/%40FunnyChannel%3Ad2%2FFunny-052365%3Ae?r=9xATNFc2PNgcFZraUMYZEEK1XnfwGTcD" },
     { name: "Internet Archive", url: "httpa://archive.org" },
-    { name: "Bouncy Balls", url: "https://bouncyballs.org" }
+    { name: "Bouncy Balls", url: "https://bouncyballs.org" },
+    { name: "UI Verse", url: "https://uiverse.io" },
+    { name: "Click The Red Button", url: "https://clicktheredbutton.com" },
+    { name: "Browser GP", url: "https://browsergp.com" },
+    { name: "Drink The Ocean", url: "https://mana.gs/play/drink-the-ocean" },
+    { name: "Kick MX", url: "https://kickmx.com" },
+    { name: "Spark To Wheels", url: "spark-to-wheels.vercel.app" }
 ];
