@@ -20,5 +20,5 @@ const websites = [
     { name: "Browser GP", url: "https://browsergp.com" },
     { name: "Drink The Ocean", url: "https://mana.gs/play/drink-the-ocean" },
     { name: "Kick MX", url: "https://kickmx.com" },
-    { name: "Spark To Wheels", url: "spark-to-wheels.vercel.app" }
+    { name: "BFCM 2026", url: "https://bfcm.shopify.com/skate" },
 ];
